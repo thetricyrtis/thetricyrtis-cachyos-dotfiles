@@ -1,0 +1,16 @@
+set -gx FZF_DEFAULT_OPTS " \
+  --height=50% \
+  --layout=reverse \
+  --border=rounded \
+  --color=bg:-1 \
+  --color=bg+:{{color8}} \
+  --color=spinner:{{color13}} \
+  --color=hl:{{color5}} \
+  --color=fg:{{color7}} \
+  --color=header:{{color11}} \
+  --color=info:{{color10}} \
+  --color=pointer:{{color13}} \
+  --color=marker:{{color13}} \
+  --color=fg+:{{color7}} \
+  --color=prompt:{{color11}} \
+  --color=hl+:{{color6}}"

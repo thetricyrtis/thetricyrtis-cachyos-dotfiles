@@ -1,0 +1,148 @@
+@import url("colors-wallust.css");
+
+* {
+    font-family: "Fira Sans", "Symbols Nerd Font", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: @on_surface;
+}
+
+/* CAPSULES */
+#custom-logo,
+#workspaces,
+#mpris,
+#window,
+#clock,
+#network,
+#bluetooth,
+#temperature,
+#cpu,
+#memory,
+#battery,
+#custom-notification {
+    background: alpha(@surface, 0.85);
+    color: @on_surface;
+    border-radius: 999px;
+    margin: 3px 4px;
+    padding: 2px 10px;
+    border: 1px solid alpha(@outline, 0.15); 
+    transition: all 0.2s ease-in-out;
+}
+
+/* HOVER EFFECTS */
+#custom-logo:hover,
+#mpris:hover,
+#window:hover,
+#clock:hover,
+#network:hover,
+#bluetooth:hover,
+#temperature:hover,
+#cpu:hover,
+#memory:hover,
+#battery:hover,
+#custom-notification:hover {
+    background: alpha(@primary, 0.25);
+    color: @primary;
+    border-color: alpha(@primary, 0.4);
+}
+
+/* ICON & NOTIFICATIONS */
+#custom-logo {
+    color: @primary;
+    font-size: 14px;
+    padding: 2px 10px;
+}
+
+#custom-notification {
+    color: @primary;
+    padding: 2px 10px;
+}
+
+/* WORKSPACES */
+#workspaces {
+    padding: 1px 5px;
+}
+
+#workspaces button {
+    background: transparent;
+    color: @outline;
+    border-radius: 999px;
+    min-width: 16px;
+    min-height: 16px;
+    padding: 0 4px;
+    margin: 1px 2px;
+    transition: all 0.2s ease;
+}
+
+#workspaces button:hover {
+    background: alpha(@primary, 0.3);
+    color: @primary;
+}
+
+#workspaces button.active {
+    background: @primary;
+    color: @on_primary;
+}
+
+#workspaces button.urgent {
+    background: @error;
+    color: @on_error;
+}
+
+/* MPRIS & WINDOW */
+#mpris {
+    color: @on_surface;
+    padding: 2px 12px;
+}
+
+#window {
+    color: @outline;
+    padding: 2px 10px;
+}
+
+/* CLOCK */
+#clock {
+    color: @primary;
+    font-weight: 700;
+    padding: 2px 14px;
+    background: alpha(@surface, 0.95);
+    border: 1px solid alpha(@primary, 0.3);
+}
+
+/* STATUS COLORS */
+#battery { color: @primary; }
+#battery.warning { color: @tertiary; }
+#battery.critical:not(.charging) { color: @error; }
+#network.disconnected { color: @error; }
+#bluetooth.connected { color: @primary; }
+#bluetooth.disabled { color: @outline; }
+
+#temperature.critical,
+#cpu.critical,
+#memory.critical {
+    color: @error;
+}
+
+#cpu.warning,
+#memory.warning {
+    color: @tertiary;
+}
+
+/* TOOLTIP */
+tooltip {
+    background: @surface;
+    color: @on_surface;
+    border: 1px solid alpha(@outline, 0.3);
+    border-radius: 10px;
+    padding: 6px 10px;
+}
+
+tooltip label {
+    color: @on_surface;
+}

@@ -1,0 +1,106 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 26,
+    "margin-top": 6,
+    "margin-left": 10,
+    "margin-right": 10,
+
+    "modules-left": [
+        "custom/logo",
+        "niri/workspaces",
+        "mpris",
+        "niri/window"
+    ],
+
+    "modules-center": [
+        "clock"
+    ],
+
+    "modules-right": [
+        "network",
+        "bluetooth",
+        "temperature",
+        "cpu",
+        "memory",
+        "battery",
+        "custom/notification"
+    ],
+
+    "custom/logo": {
+        "format": "󰣇",
+        "tooltip": false,
+        "on-click": "wofi --show drun"
+    },
+
+    "mpris": {
+        "format": "{player_icon} {title} - {artist}",
+        "player-icons": {
+            "default": "󰐊"
+        },
+        "max-length": 35
+    },
+
+    "niri/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "default": ""
+        },
+        "icons": {
+            "1": "󰇄",
+            "2": "󰇅",
+            "3": "󰇆",
+            "4": "󰇇",
+            "5": "󰇈"
+        }
+    },
+
+    "niri/window": {
+        "format": "{}",
+        "max-length": 25
+    },
+
+    "clock": {
+        "format": "{:%H:%M}",
+        "tooltip": false
+    },
+
+    "network": {
+        "format-wifi": "󰤨 {essid}",
+        "format-disconnected": "󰤭",
+        "tooltip-format": "{ifname}: {ipaddr}"
+    },
+
+    "bluetooth": {
+        "format": "󰂯 {status}"
+    },
+
+    "temperature": {
+        "format": "󰔏 {temperatureC}°",
+        "critical-threshold": 80
+    },
+
+    "cpu": {
+        "format": "󰍛 {usage}%"
+    },
+
+    "memory": {
+        "format": "󰘚 {percentage}%"
+    },
+
+    "battery": {
+        "format": "{icon} {capacity}%",
+        "format-charging": "󰂄 {capacity}%",
+        "format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+        "states": {
+            "warning": 30,
+            "critical": 15
+        }
+    },
+
+    "custom/notification": {
+        "format": "󰂚",
+        "on-click": "swaync-client -t",
+        "tooltip": false
+    }
+}

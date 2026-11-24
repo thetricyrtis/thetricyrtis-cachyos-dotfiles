@@ -1,0 +1,458 @@
+@import url("file:///home/mikail/.config/swaync/colors-wallust.css");
+
+* {
+    font-family: "JetBrains Mono Nerd Font", "Fira Sans", "Symbols Nerd Font", sans-serif;
+    font-size: 14px;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    color: @foreground;
+}
+
+scrollbar,
+scrollbar slider,
+scrolldown,
+scrollup {
+    background: transparent;
+    border: none;
+    min-width: 0px;
+    min-height: 0px;
+}
+
+.blank-window {
+    background: transparent;
+}
+
+.control-center {
+    background: @background;
+    border-left: 1px solid mix(@background, @foreground, 0.15);
+    border-radius: 16px 0px 0px 16px;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, .5);
+}
+
+.widget-dnd,
+.widget-volume,
+.widget-backlight,
+.widget-mpris {
+    margin: 6px 12px;
+    border-radius: 14px;
+    background: mix(@background, @foreground, 0.06);
+}
+
+/* ─────────────────────────────────────────────
+   BAŞLIK VE TEMİZLE BUTONU
+   ───────────────────────────────────────────── */
+.widget-title {
+    background: transparent;
+    margin: 16px 12px 6px 12px;
+    color: @foreground;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.widget-title > button {
+    background: mix(@background, @foreground, 0.1);
+    color: @foreground;
+    border-radius: 10px;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+}
+
+.widget-title > button:hover {
+    background: mix(@background, @color4, 0.2);
+    color: @color4;
+}
+
+.widget-title > button:active {
+    background: @color4;
+    color: @background;
+}
+
+.widget-dnd {
+    padding: 8px 14px;
+}
+
+.widget-dnd > label {
+    font-size: 13px;
+    font-weight: 600;
+    color: @foreground;
+}
+
+.widget-dnd > switch {
+    background: mix(@background, @foreground, 0.15);
+    border-radius: 14px;
+    border: none;
+}
+
+.widget-dnd > switch:hover {
+    background: mix(@background, @foreground, 0.22);
+}
+
+.widget-dnd > switch:checked {
+    background: @color4;
+}
+
+.widget-dnd > switch:checked:hover {
+    background: @color4;
+}
+
+.widget-dnd > switch slider {
+    background: @background;
+    border-radius: 50%;
+    min-width: 16px;
+    min-height: 16px;
+    margin: 2px;
+}
+
+.widget-buttons-grid {
+    background: transparent;
+    margin: 0 12px 6px 12px;
+    padding: 4px;
+}
+
+.widget-buttons-grid > flowbox {
+    background: transparent;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button {
+    background: mix(@background, @foreground, 0.06);
+    color: @foreground;
+    border-radius: 14px;
+    padding: 10px 14px;
+    font-weight: 600;
+    font-size: 13px;
+    border: none;
+    margin: 4px;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:hover {
+    background: mix(@background, @color4, 0.2);
+    color: @color4;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:checked,
+.widget-buttons-grid > flowbox > flowboxchild > button.toggle:checked,
+.widget-buttons-grid > flowbox > flowboxchild > button.active {
+    background: @color4;
+    color: @background;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:checked:hover,
+.widget-buttons-grid > flowbox > flowboxchild > button.toggle:checked:hover {
+    background: mix(@background, @color4, 0.7);
+    color: @background;
+}
+
+.widget-volume,
+.widget-backlight {
+    padding: 6px 14px;
+}
+
+.widget-volume > box,
+.widget-backlight > box {
+    padding: 0;
+    margin: 0;
+}
+
+.widget-volume label,
+.widget-backlight label {
+    color: @color4;
+    font-size: 15px;
+    margin-right: 10px;
+}
+
+.widget-volume button {
+    background: transparent;
+    color: @foreground;
+    padding: 4px 8px;
+    margin-left: 8px;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.widget-volume button:hover {
+    background: mix(@background, @color4, 0.2);
+    color: @color4;
+}
+
+.widget-volume .per-app-volume {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid mix(@background, @foreground, 0.12);
+}
+
+scale trough {
+    background: mix(@background, @foreground, 0.12);
+    min-height: 8px;
+    border-radius: 10px;
+    border: none;
+}
+
+scale highlight {
+    background: @color4;
+    border-radius: 10px;
+}
+
+scale slider {
+    background: @background;
+    min-width: 12px;
+    min-height: 12px;
+    border-radius: 50%;
+    border: 3px solid @color4;
+    margin: -2px;
+}
+
+.widget-mpris {
+    padding: 10px;
+}
+
+.widget-mpris-player {
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+}
+
+.widget-mpris-album-art {
+    border-radius: 10px;
+}
+
+.widget-mpris-title {
+    font-weight: 700;
+    font-size: 13px;
+    color: @foreground;
+}
+
+.widget-mpris-subtitle {
+    font-size: 11px;
+    font-weight: 500;
+    color: mix(@foreground, @background, 0.4);
+}
+
+.widget-mpris button {
+    background: mix(@background, @foreground, 0.08);
+    color: @foreground;
+    border-radius: 999px;
+    padding: 4px;
+    margin: 0 3px;
+    min-width: 26px;
+    min-height: 26px;
+    border: none;
+}
+
+.widget-mpris button:hover {
+    background: @color4;
+    color: @background;
+}
+
+picture.mpris-background {
+    opacity: 0;
+}
+
+.control-center .notification-row .notification-background {
+    background: mix(@background, @foreground, 0.06);
+    border-radius: 14px;
+    border: 1px solid mix(@background, @foreground, 0.12);
+    margin: 6px 12px;
+    padding: 10px;
+}
+
+.control-center .notification-row .notification-background .notification.critical {
+    border: 1px solid @color1;
+    color: @color1;
+}
+
+.control-center .notification-row .notification-background .notification .notification-content {
+    margin: 0;
+    padding: 4px;
+}
+
+.control-center .notification-row .notification-background .notification > *:last-child > * {
+    min-height: 2.4em;
+}
+
+.control-center .notification-row .notification-background .notification > *:last-child > * .notification-action {
+    background: mix(@background, @foreground, 0.1);
+    color: @foreground;
+    border-radius: 8px;
+    margin: 6px;
+    border: 1px solid transparent;
+}
+
+.control-center .notification-row .notification-background .notification > *:last-child > * .notification-action:hover {
+    background: mix(@background, @color4, 0.2);
+    color: @color4;
+    border: 1px solid @color4;
+}
+
+.control-center .notification-row .notification-background .notification > *:last-child > * .notification-action:active {
+    background: @color4;
+    color: @background;
+}
+
+/* Kapatma butonu */
+.control-center .notification-row .notification-background .close-button {
+    background: mix(@background, @foreground, 0.1);
+    color: @foreground;
+    border-radius: 999px;
+    padding: 2px;
+    min-width: 18px;
+    min-height: 18px;
+    margin: 0;
+    border: none;
+}
+
+.control-center .notification-row .notification-background .close-button:hover {
+    background: @color1;
+    color: @background;
+}
+
+.control-center .notification-row .notification-background .close-button:active {
+    background: @color1;
+    color: @background;
+}
+
+progressbar,
+progress,
+trough {
+    border-radius: 6px;
+}
+
+progressbar {
+    background-color: mix(@background, @foreground, 0.1);
+}
+
+.notification.critical progress,
+.notification.low progress,
+.notification.normal progress {
+    background-color: @color4;
+}
+
+.notification-group {
+    margin: 2px 12px;
+}
+
+.notification-group-headers {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: @foreground;
+    letter-spacing: 1px;
+}
+
+.notification-group-icon {
+    color: @color4;
+}
+
+.notification-group-collapse-button,
+.notification-group-close-all-button {
+    background: transparent;
+    color: @foreground;
+    margin: 4px;
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.notification-group-collapse-button:hover,
+.notification-group-close-all-button:hover {
+    background: mix(@background, @color4, 0.2);
+    color: @color4;
+}
+
+.floating-notifications.background .notification-row .notification-background {
+    background: mix(@background, @foreground, 0.08);
+    box-shadow: 0 0 8px 0 rgba(0, 0, 0, .6);
+    border: 1px solid mix(@background, @foreground, 0.15);
+    border-radius: 14px;
+    margin: 8px;
+    padding: 0;
+}
+
+.floating-notifications.background .notification-row .notification-background .notification {
+    padding: 6px;
+    border-radius: 10px;
+}
+
+.floating-notifications.background .notification-row .notification-background .notification.critical {
+    border: 2px solid @color1;
+}
+
+.floating-notifications.background .notification-row .notification-background .notification .notification-content {
+    margin: 8px;
+}
+
+.floating-notifications.background .notification-row .notification-background .notification > *:last-child > * {
+    min-height: 2.4em;
+}
+
+.floating-notifications.background .notification-row .notification-background .notification > *:last-child > * .notification-action {
+    border-radius: 8px;
+    background-color: mix(@background, @foreground, 0.1);
+    margin: 6px;
+    border: 1px solid transparent;
+}
+
+.floating-notifications.background .notification-row .notification-background .notification > *:last-child > * .notification-action:hover {
+    background-color: mix(@background, @color4, 0.2);
+    color: @color4;
+    border: 1px solid @color4;
+}
+
+.floating-notifications.background .notification-row .notification-background .notification > *:last-child > * .notification-action:active {
+    background-color: @color4;
+    color: @background;
+}
+
+.floating-notifications.background .notification-row .notification-background .close-button {
+    margin: 6px;
+    padding: 2px;
+    border-radius: 999px;
+    background-color: transparent;
+    border: 1px solid transparent;
+}
+
+.floating-notifications.background .notification-row .notification-background .close-button:hover {
+    background-color: @color1;
+    color: @background;
+}
+
+.floating-notifications.background .notification-row .notification-background .close-button:active {
+    background-color: @color1;
+    color: @background;
+}
+
+.image {
+    margin: 10px 20px 10px 0px;
+}
+
+.summary {
+    font-weight: 800;
+    font-size: 1rem;
+    color: @foreground;
+}
+
+.time {
+    font-size: 11px;
+    font-weight: 500;
+    color: mix(@foreground, @background, 0.4);
+    margin-right: 20px;
+}
+
+.body {
+    font-size: 0.8rem;
+    color: mix(@foreground, @background, 0.2);
+    margin-top: 4px;
+}
+
+.control-center .notification-row:empty {
+    min-height: 80px;
+}
+
+.notification-placeholder {
+    opacity: 0.4;
+    font-size: 0.9rem;
+}
+
+.widget-label {
+    margin: 0;
+    padding: 0;
+    font-size: 0.1rem;
+}

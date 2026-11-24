@@ -1,0 +1,49 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "instrumentation": {
+    "performance_profiler": {
+      "enabled": false
+    }
+  },
+  "buffer_line_height": "comfortable",
+  "autosave": "on_window_change",
+  "lsp": {
+    "rust-analyzer": {
+      "initialization_options": {
+        "checkOnSave": false,
+        "cargo": {
+          "buildScripts": {
+            "enable": false,
+          },
+        },
+        "procMacro": {
+          "enable": false,
+        },
+      },
+    },
+  },
+  "inlay_hints": {
+    "enabled": true,
+    "show_type_hints": true,
+    "show_parameter_hints": true,
+    "toggle_on_modifiers_press": {
+      "alt": true,
+    },
+  },
+  "show_completions_on_input": true,
+  "format_on_save": "on",
+  "use_autoclose": true,
+  "use_auto_surround": true,
+  "icon_theme": "Catppuccin Frappé",
+  "base_keymap": "VSCode",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": "Catppuccin Espresso (Blur) [Light]",
+}

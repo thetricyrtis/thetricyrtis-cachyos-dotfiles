@@ -1,0 +1,71 @@
+@import url("file:///home/mikail/.config/wofi/colors-wallust.css");
+
+* {
+    font-family: "Fira Sans", "Symbols Nerd Font";
+    font-size: 13px;
+    font-weight: 500;
+    border: none;
+    outline: none;
+}
+
+window {
+    background-color: alpha(@background, 0.97);
+    color: @foreground;
+    border: 1px solid alpha(@color1, 0.30);
+    border-radius: 20px;
+    padding: 22px;
+}
+
+#outer-box {
+    background-color: transparent;
+    padding: 4px;
+}
+
+#input {
+    background-color: alpha(@foreground, 0.06);
+    color: @foreground;
+    border: 1px solid alpha(@color1, 0.25);
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin: 0 0 16px 0;
+}
+
+#input:focus {
+    background-color: alpha(@color4, 0.10);
+    border: 1px solid alpha(@color4, 0.70);
+}
+
+#inner-box,
+#scroll {
+    background-color: transparent;
+}
+
+#entry {
+    background-color: transparent;
+    color: @foreground;
+    border-radius: 10px;
+    padding: 11px 14px;
+    margin: 3px 0;
+}
+
+#entry:hover {
+    background-color: alpha(@color2, 0.16);
+}
+
+#entry:selected,
+#entry:selected:hover {
+    background-color: @color4;
+    color: @background;
+}
+
+#img {
+    margin-right: 12px;
+}
+
+#text {
+    color: @foreground;
+}
+
+#entry:selected #text {
+    color: @background;
+}

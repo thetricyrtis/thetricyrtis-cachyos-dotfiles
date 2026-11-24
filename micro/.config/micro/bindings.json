@@ -1,0 +1,8 @@
+{
+    "Alt-e": "command:tree",
+    "Ctrl-f": "command:fzf",
+    "Alt-/": "lua:comment.comment",
+    "Alt-v": "command:vsplit",
+    "Alt-h": "command:hsplit",
+    "Alt-t": "command:tab"
+}

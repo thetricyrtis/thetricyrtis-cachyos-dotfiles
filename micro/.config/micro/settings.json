@@ -1,0 +1,15 @@
+{
+    "colorscheme": "wallust",
+    "cursorline": true,
+    "ruler": true,
+    "relativeruler": false,
+    "tabsize": 4,
+    "tabstospaces": true,
+    "scrollbar": false,
+    "autosave": false,
+    "saveundo": true,
+    "statusformatl": "$(filename) $(modified) | Line: $(line)/$(loccount) Col: $(col)",
+    "statusformatr": "$(opt:filetype) | $(opt:encoding)",
+    "ignorecase": true,
+    "lsp.server": "rust=/usr/lib/rustup/bin/rust-analyzer"
+}

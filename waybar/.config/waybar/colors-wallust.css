@@ -1,0 +1,19 @@
+@define-color background #0E1012;
+@define-color foreground #FBF8F6;
+
+@define-color primary #CEAFB4;
+@define-color on_primary #F1EDEA;
+
+@define-color surface #0E1012;
+@define-color on_surface #FBF8F6;
+
+@define-color error #9E9296;
+@define-color on_error #F1EDEA;
+
+@define-color tertiary #C7D5DE;
+@define-color outline #A8A6A4;
+
+@define-color color1 #9E9296;
+@define-color color2 #BD85A2;
+@define-color color3 #8F9DA6;
+@define-color color4 #CEAFB4;
